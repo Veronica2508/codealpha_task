@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Flashcard Quiz App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fa-solid fa-book-open"></i>
+
+Flashcard Quiz
+
+</div>
+
+<div class="nav-buttons">
+
+<button onclick="goDashboard()">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Dashboard
+
+</button>
+
+</div>
+
+</nav>
+
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<h1>
+
+Welcome to Flashcard Quiz App
+
+</h1>
+
+<p>
+
+Improve your knowledge one flashcard at a time.
+
+Learn faster.
+
+Remember longer.
+
+Achieve more.
+
+</p>
+
+<button class="start-btn"
+
+onclick="startLearning()">
+
+Start Learning
+
+</button>
+
+</section>
+
+
+<!-- Motivation Card -->
+
+<section class="motivation">
+
+<div class="quote-card">
+
+<h2>
+
+💡 Daily Motivation
+
+</h2>
+
+<p id="dailyQuote">
+
+"The expert in anything was once a beginner."
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- Categories -->
+
+<section class="categories">
+
+<h2>
+
+Choose Your Quiz
+
+</h2>
+
+<div class="category-grid">
+
+<div class="category-card"
+
+onclick="openQuiz(1)">
+
+<h3>Quiz 1</h3>
+
+<p>10 Flashcards</p>
+
+</div>
+
+
+<div class="category-card"
+
+onclick="openQuiz(2)">
+
+<h3>Quiz 2</h3>
+
+<p>10 Flashcards</p>
+
+</div>
+
+
+<div class="category-card"
+
+onclick="openQuiz(3)">
+
+<h3>Quiz 3</h3>
+
+<p>10 Flashcards</p>
+
+</div>
+
+
+<div class="category-card"
+
+onclick="openQuiz(4)">
+
+<h3>Quiz 4</h3>
+
+<p>10 Flashcards</p>
+
+</div>
+
+
+<div class="category-card"
+
+onclick="openQuiz(5)">
+
+<h3>Quiz 5</h3>
+
+<p>10 Flashcards</p>
+
+</div>
+
+
+<div class="category-card"
+
+onclick="openQuiz(6)">
+
+<h3>Quiz 6</h3>
+
+<p>10 Flashcards</p>
+
+</div>
+
+
+<div class="category-card"
+
+onclick="openQuiz(7)">
+
+<h3>Quiz 7</h3>
+
+<p>10 Flashcards</p>
+
+</div>
+
+
+<div class="category-card"
+
+onclick="openQuiz(8)">
+
+<h3>Quiz 8</h3>
+
+<p>10 Flashcards</p>
+
+</div>
+
+
+<div class="category-card"
+
+onclick="openQuiz(9)">
+
+<h3>Quiz 9</h3>
+
+<p>10 Flashcards</p>
+
+</div>
+
+
+<div class="category-card"
+
+onclick="openQuiz(10)">
+
+<h3>Quiz 10</h3>
+
+<p>10 Flashcards</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- Features -->
+
+<section class="features">
+
+<h2>
+
+Why Choose Our App?
+
+</h2>
+
+<div class="feature-container">
+
+<div class="feature">
+
+<i class="fa-solid fa-brain"></i>
+
+<h3>
+
+Learn Faster
+
+</h3>
+
+<p>
+
+Interactive flashcards improve memory retention.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-rocket"></i>
+
+<h3>
+
+Boost Knowledge
+
+</h3>
+
+<p>
+
+Practice every day and become an expert.
+
+</p>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-chart-column"></i>
+
+<h3>
+
+Track Progress
+
+</h3>
+
+<p>
+
+Monitor your learning using Dashboard.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+© 2026 Flashcard Quiz App
+
+Internship Project
+
+</p>
+
+</footer>
+
+
+
+<script>
+
+const quotes=[
+
+"Success is the sum of small efforts repeated every day.",
+
+"Learning never exhausts the mind.",
+
+"Knowledge is power.",
+
+"Small progress is still progress.",
+
+"Dream big. Learn bigger."
+
+];
+
+document.getElementById("dailyQuote").innerHTML=
+
+quotes[Math.floor(Math.random()*quotes.length)];
+
+function startLearning(){
+
+window.location="quiz.html";
+
+}
+
+function openQuiz(number){
+
+localStorage.setItem("currentQuiz",number);
+
+window.location="quiz.html";
+
+}
+
+function goDashboard(){
+
+window.location="dashboard.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

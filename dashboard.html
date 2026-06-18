@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fa-solid fa-book-open"></i>
+
+Flashcard Quiz
+
+</div>
+
+<div class="nav-buttons">
+
+<button onclick="window.location='index.html'">
+
+🏠 Home
+
+</button>
+
+</div>
+
+</nav>
+
+
+<section class="dashboard">
+
+<h1>
+
+📊 Dashboard
+
+</h1>
+
+<div class="dashboard-grid">
+
+<div class="dashboard-card">
+
+<i class="fa-solid fa-book"></i>
+
+<h2 id="totalFlashcards">
+
+100
+
+</h2>
+
+<p>
+
+Total Flashcards
+
+</p>
+
+</div>
+
+
+<div class="dashboard-card">
+
+<i class="fa-solid fa-layer-group"></i>
+
+<h2>
+
+10
+
+</h2>
+
+<p>
+
+Quiz Categories
+
+</p>
+
+</div>
+
+
+<div class="dashboard-card">
+
+<i class="fa-solid fa-check-circle"></i>
+
+<h2 id="completedQuiz">
+
+0
+
+</h2>
+
+<p>
+
+Completed Quiz
+
+</p>
+
+</div>
+
+
+<div class="dashboard-card">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h2 id="progress">
+
+0%
+
+</h2>
+
+<p>
+
+Overall Progress
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="progress-section">
+
+<h2>
+
+Learning Progress
+
+</h2>
+
+<div class="progress-bar">
+
+<div class="progress-fill"
+
+id="dashboardProgress">
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="dashboard-buttons">
+
+<button
+onclick="window.location='quiz.html'">
+
+Continue Learning
+
+</button>
+
+<button
+onclick="window.location='index.html'">
+
+Back to Home
+
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+let total=100;
+
+let completed=
+
+Number(localStorage.getItem("completedQuiz"))||0;
+
+document.getElementById("completedQuiz").innerHTML=
+
+completed;
+
+let percent=
+
+(completed/10)*100;
+
+document.getElementById("progress").innerHTML=
+
+percent+"%";
+
+document.getElementById("dashboardProgress").style.width=
+
+percent+"%";
+
+</script>
+
+</body>
+
+</html>

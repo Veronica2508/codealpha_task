@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Flashcard Quiz</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fa-solid fa-book-open"></i>
+
+Flashcard Quiz
+
+</div>
+
+<div class="nav-buttons">
+
+<button onclick="window.location='index.html'">
+
+Home
+
+</button>
+
+<button onclick="window.location='dashboard.html'">
+
+Dashboard
+
+</button>
+
+</div>
+
+</nav>
+
+
+<section class="quiz-container">
+
+<h1 id="quizTitle">
+
+Quiz 1
+
+</h1>
+
+<div class="progress-area">
+
+<div class="progress-text">
+
+Card <span id="currentCard">1</span>
+
+/
+
+<span id="totalCards">10</span>
+
+</div>
+
+<div class="progress-bar">
+
+<div class="progress-fill"
+id="progressFill">
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="flashcard">
+
+<div class="flashcard-inner"
+id="flashcard">
+
+<div class="flashcard-front">
+
+<h2 id="question">
+
+Question
+
+</h2>
+
+<button id="showAnswerBtn">
+
+Show Answer
+
+</button>
+
+</div>
+
+<div class="flashcard-back">
+
+<h2>
+
+Answer
+
+</h2>
+
+<p id="answer">
+
+Answer goes here
+
+</p>
+
+<button id="hideAnswerBtn">
+
+Back
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="navigation-buttons">
+
+<button id="prevBtn">
+
+⬅ Previous
+
+</button>
+
+<button id="nextBtn">
+
+Next ➡
+
+</button>
+
+</div>
+
+
+<div class="editor">
+
+<h2>
+
+Manage Flashcards
+
+</h2>
+
+<input
+type="text"
+id="questionInput"
+placeholder="Enter Question">
+
+<textarea
+id="answerInput"
+placeholder="Enter Answer">
+
+</textarea>
+
+<div class="editor-buttons">
+
+<button id="addBtn">
+
+➕
+
+Add Card
+
+</button>
+
+<button id="editBtn">
+
+✏
+
+Edit Card
+
+</button>
+
+<button id="deleteBtn">
+
+🗑
+
+Delete Card
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="data.js"></script>
+
+<script src="scrip.js"></script>
+
+</body>
+
+</html>
